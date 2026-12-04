@@ -1,4 +1,6 @@
-﻿source: [EntityFramework.Docs/entity-framework/core]
+﻿---
+source: [EntityFramework.Docs[EntityFramework.Docs/entity-framework/core]
+---
 # Entity Framework Core
 ## Welcome!
   - Entity Framework Core
